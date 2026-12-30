@@ -41,6 +41,6 @@ Esse ano, houve poucas mudanças em relação a 2025, mas destaco:
 
 1. Troquei o Deezer pelo Apple Music, principalmente pela integração mais fluida com o Apple Watch.
 2. Depois que descobri o Budget Flow, adeus planilhas!
-3. As ferramentas de IA estiveram bem mais presentes no meu dia a dia, não tem mais volta. Passei a usar o Cursor, que agora se chama "Grok Build", como orquestrador de agentes, além de ser a ferramenta da empresa para a qual presto serviços.
-4. Passei a usar muito mais o Microsoft Teams e o Outlook por serem as ferramentas de comunicação da empresa para a qual presto serviços. Uso os dois como web apps no Linux e, sem dúvidas, continuo achando a usabilidade horrível.
+3. As ferramentas de IA estiveram bem mais presentes no meu dia a dia, não tem mais volta. Passei a usar o Cursor, que agora se chama "Grok Build".
+4. Passei a usar muito mais o Microsoft Teams e o Outlook e uso os dois como web apps no Linux e, sem dúvidas, continuo achando a usabilidade horrível.
 5. Por último, passei a usar o Folio como lista de leitura. Aplicativo simples e eficiente.
