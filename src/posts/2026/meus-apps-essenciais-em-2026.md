@@ -2,7 +2,7 @@
 layout: post
 title: Meus aplicativos essenciais em 2026
 summary: Confira minha seleção de apps essenciais para 2026.
-date: 2026-12-31
+date: 2026-12-30
 tags: [apps, listas]
 ---
 Mais um ano finalizando e, mais uma vez, compartilhando os apps que usei em 2026. Esse ano, tive que incluir ferramentas de IA no processo também.
